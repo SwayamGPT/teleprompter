@@ -4,7 +4,7 @@
   "description": "A Windows teleprompter whose window is invisible to screen recording and screen sharing.",
   "main": "src/main.js",
   "author": "SwayamGPT",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win",
